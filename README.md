@@ -10,12 +10,17 @@
 ---
 
 ### 🏅 Highlights
-- 🎖️ **Google Student Ambassador** *(Reselected)*
-- 🧠 **IBM SkillBuild** AI & ML Intern
-- 🐾 Built **Animal Detection & Alert System** — YOLOv8 + EfficientNet-B0 + Arduino + GPS + Twilio SMS    
-- 🏫 Built **LeaveSync** — full-stack leave management app for college (React + Firebase)
-- 🌍 Portfolio: https://yugal-portfolio-l.vercel.app/
+## 🏅 Highlights
 
+- **Google Student Ambassador (reselected):** led an eight-member team running Python data visualization workshops (attendance up 30%) and set up Google Cloud labs for 120+ students, cutting setup time by 45% with Python and Bash.
+- **AI & ML Intern, Iconiqpages:** built a WhatsApp enquiry assistant for a real-estate CRM. It answers only from verified inventory, skips duplicate messages and checks consent.
+- **GSSoC 2026:** ranked #92 globally among 50,000+ contributors.
+- **Animal Detection & Alert System:** YOLOv8, EfficientNet-B0, Arduino, GPS and Twilio SMS. It reached 95%+ accuracy, 30+ FPS and alerts in under 2 seconds on a prototype costing about INR 5,000.
+- **VyaparMind:** multi-agent back-office assistant for Indian kirana stores, built for the ChatGPT Codex India Hackathon 2026. [Live demo](https://vyapar-mind-ai-8fjs.vercel.app) · [Code](https://github.com/Yugal0708/VyaparMind-AI)
+- **DataWhisper:** ask questions about a dataset in plain language and get charts, insights and an HTML report.
+- **LeaveSync:** full-stack leave management app for my college (React and Firebase).
+- **Campus Ambassador:** IIT Bombay Techfest (Certificate of Appreciation) and E-Cell IIT Guwahati's Annual Entrepreneurship Summit.
+- **Portfolio:**  https://yugal-portfolio-l.vercel.app/
 
 ## 🌐 Socials:
 [![Discord](https://img.shields.io/badge/Discord-%237289DA.svg?logo=discord&logoColor=white)](https://discord.gg/yugal070) [![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/https://www.instagram.com/mr_yugal__77) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/https://www.linkedin.com/in/yugal-bilawane-1b029b32b/) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:yugalbilawane0514@gmail.com) 
