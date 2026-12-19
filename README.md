@@ -10,7 +10,7 @@
 ---
 
 ### 🏅 Highlights
-## 🏅 Highlights
+
 
 - **Google Student Ambassador (reselected):** led an eight-member team running Python data visualization workshops (attendance up 30%) and set up Google Cloud labs for 120+ students, cutting setup time by 45% with Python and Bash.
 - **AI & ML Intern, Iconiqpages:** built a WhatsApp enquiry assistant for a real-estate CRM. It answers only from verified inventory, skips duplicate messages and checks consent.
